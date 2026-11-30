@@ -1,0 +1,33 @@
+# Changelog
+
+## Unreleased
+
+## 0.1.0 — 2026-11-30
+
+First public release.
+
+### Added
+
+- A Session header chip with the active time of the whole Session tree and its
+  token total: `⏱ 01:42:07 · 1.4M`.
+- An active-time union clock per tree: overlapping turns count once, a member
+  that outlives the captain's turn keeps counting, and a Session disposed
+  mid-turn closes its open interval.
+- A durable tree record in `$DSH_HOME/session-timer-trees.json` (500 most
+  recently touched trees, coalesced writes) that floors the reading in a new
+  process; a tree with members but no record is rebuilt once from stored
+  session logs.
+- Token totals from the durable `tokenUsage` projection of the root Session and
+  every nested subagent, including cache read and cache write, with the
+  session/subagent split in the tooltip and an honest "N of M session(s) report
+  usage" reading.
+- A `sessionTimer` host projection (`stateVersion: 2`) and a web client chip
+  registered on `conversation.session.header.actions`.
+- Tests for the tree clock, token totals, the durable record and projection
+  ordering.
+
+### Notes
+
+- No configuration: the plugin has no `Config` schema and no settings page.
+- The client half supports the web platform only.
+- Requires DSH `>=0.2.0-rc.1 <0.3.0` and Node.js 22 or newer.

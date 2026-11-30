@@ -1,0 +1,5 @@
+# dsh-session-timer: host half registers the `sessionTimer` projection, the
+# client half renders the runtime chip in the Session header.
+- insert:
+    - id: session-timer
+      name: dsh-session-timer

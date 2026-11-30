@@ -1,0 +1,81 @@
+{
+  "name": "dsh-session-timer",
+  "version": "0.1.0",
+  "description": "Session header chip for DeepSeek Harness: the active time and token total of a Session tree, subagents included",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.ru.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/union.test.mjs && node test/tokens.test.mjs && node test/durable.test.mjs && node scripts/build.mjs && node test/ordering.test.mjs",
+    "prepublishOnly": "npm test",
+    "release": "npm test && npm publish --access public"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-web",
+    "cordis",
+    "cordis-plugin",
+    "session-timer",
+    "timer",
+    "active-time",
+    "elapsed-time",
+    "token-usage",
+    "tokens",
+    "usage",
+    "observability",
+    "header",
+    "chip",
+    "web-ui",
+    "subagents",
+    "agent-teams"
+  ],
+  "license": "MIT",
+  "author": "5alex52",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/5alex52/dsh-session-timer.git"
+  },
+  "homepage": "https://github.com/5alex52/dsh-session-timer#readme",
+  "bugs": {
+    "url": "https://github.com/5alex52/dsh-session-timer/issues"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
