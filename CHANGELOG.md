@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 0.1.1 — 2026-12-02
+
+### Added
+
+- Plugin-card metadata in `locale/{en,ru,zh}.json`, reachable through the
+  `./locale/*.json` export: the Plugins page shows a title and a description
+  instead of the package id.
+- A screenshot of the chip in `assets/`, shipped in the tarball and shown at
+  the top of the README on GitHub and npm.
+
 ## 0.1.0 — 2026-11-30
 
 First public release.

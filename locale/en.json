@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session timer",
+    "description": "Active time and token total of a whole Session tree — this Session plus every subagent it delegated to — in one chip in the Session header."
+  }
+}

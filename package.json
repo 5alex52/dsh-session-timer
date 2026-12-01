@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-timer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Session header chip for DeepSeek Harness: the active time and token total of a Session tree, subagents included",
   "icon": "./icon.svg",
   "type": "module",
@@ -12,10 +12,13 @@
     "./client": {
       "default": "./lib/client.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
+    "assets",
     "lib",
+    "locale",
     "cordis.patch.yml",
     "icon.svg",
     "README.md",
