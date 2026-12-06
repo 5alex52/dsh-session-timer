@@ -13,7 +13,7 @@ Session header with the **active time** and the **token total** of a whole
 Session tree — the Session you are looking at plus every subagent it delegated
 to, AgentTeams members included.
 
-![The timer chip in the Session header](assets/chip.png)
+![The timer chip in the Session header: 31 seconds of active time and 58.7K tokens](assets/chip.png)
 
 ```
 ⏱ 01:42:07 · 1.4M
