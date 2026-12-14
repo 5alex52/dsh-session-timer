@@ -4,7 +4,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/dsh-session-timer?cacheSeconds=3600)](https://www.npmjs.com/package/dsh-session-timer)
 [![license](https://img.shields.io/github/license/5alex52/dsh-session-timer)](LICENSE)
 [![ci](https://github.com/5alex52/dsh-session-timer/actions/workflows/ci.yml/badge.svg)](https://github.com/5alex52/dsh-session-timer/actions/workflows/ci.yml)
-[![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.0--rc.1%20%3C0.3.0-4B5563)](https://github.com/deepseek-ai/deepseek-harness)
+[![dsh](https://img.shields.io/badge/dsh-%3E%3D0.3.0--rc.1%20%3C0.4.0-4B5563)](https://github.com/deepseek-ai/deepseek-harness)
 [![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
 
 
@@ -70,7 +70,7 @@ and no configuration keys are involved.
 The package declares `dsh.bundle`, so `dsh plugin add` mounts the
 `session-timer` row for you. The client half runs only on the web platform.
 
-Requirements: DSH `>=0.2.0-rc.1 <0.3.0` and Node.js 22 or newer.
+Requirements: DSH `>=0.3.0-rc.1 <0.4.0` and Node.js 22 or newer.
 
 Uninstall:
 
