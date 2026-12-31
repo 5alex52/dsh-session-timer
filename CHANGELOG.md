@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 0.1.3 — 2026-12-31
+
+DSH 0.4 support. `engines.dsh` is now `^0.4.0-rc.2`; the old
+`^0.3.0-rc.1` range made the plugin manager skip the bundle on
+0.4.0-rc.2 with `incompatible-version`.
+
+- No code changes: the `conversation.session.header.actions` seat, the
+  `sessionProjections.register` call read through `handle.stateOf`, and the
+  `session/event` / `session/disposed` listeners keep their shapes in 0.4.
+- Verified on 0.4.0-rc.2: the bundle loads without a skip line and the client
+  module is requested by the shell.
+- DSH 0.3.x is no longer admitted by the range.
+
 ## 0.1.2 — 2026-12-14
 
 DSH 0.3 support. `engines.dsh` is now `^0.3.0-rc.1`; the old
